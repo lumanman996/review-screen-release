@@ -20,12 +20,12 @@
 
 ## 下载与安装
 
-当前版本：**v1.0.1**。请下载下表中适合你的 ZIP，不要下载 GitHub 自动生成的 **Source code**。
+当前版本：**v1.0.2**。请下载下表中适合你的 ZIP，不要下载 GitHub 自动生成的 **Source code**。
 
 | 你的电脑 | 下载安装包 | 打开方式 |
 | :--- | :--- | :--- |
-| Windows 10 / 11（64 位） | [Windows 版](https://github.com/lumanman996/review-screen-release/releases/download/v1.0.1/review-screen-v1.0.1-windows.zip) | 完整解压到固定目录，再双击 `精讲大屏.exe`。 |
-| Apple 芯片 Mac（M 系列） | [Mac 版](https://github.com/lumanman996/review-screen-release/releases/download/v1.0.1/review-screen-v1.0.1-mac.zip) | 解压，将「精讲大屏.app」拖到「应用程序」，再打开。 |
+| Windows 10 / 11（64 位） | [Windows 版](https://github.com/lumanman996/review-screen-release/releases/download/v1.0.2/review-screen-v1.0.2-windows.zip) | 完整解压到固定目录，再双击 `精讲大屏.exe`。 |
+| Apple 芯片 Mac（M 系列） | [Mac 版](https://github.com/lumanman996/review-screen-release/releases/download/v1.0.2/review-screen-v1.0.2-mac.zip) | 解压，将「精讲大屏.app」拖到「应用程序」，再打开。 |
 
 - Mac 包不支持 Intel Mac。程序未做 Windows Authenticode 签名或 Apple 公证，首次打开可能有系统提示。请先核对官方下载页和发布说明里的 SHA-256；来源不明的文件不要运行。
 - 初次使用：打开后点「⚡ 1 秒体验物理合卷示例」即可完整感受，或直接把自己的 `.docx` 复习卷拖进虚线框 → 选主题色卡 → 导出 HTML / PPTX。
